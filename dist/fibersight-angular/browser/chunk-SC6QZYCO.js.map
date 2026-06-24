@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/common/badge.component.ts"],
+  "sourcesContent": ["import { Component, Input } from '@angular/core'\nimport { CommonModule } from '@angular/common'\nimport { getBadgeClass } from '../../models/device.model'\n\n@Component({\n  selector: 'app-badge',\n  standalone: true,\n  imports: [CommonModule],\n  template: `<span class=\"badge\" [class]=\"badgeClass\">{{ status }}</span>`\n})\nexport class BadgeComponent {\n  @Input() status: string = 'Normal'\n  get badgeClass(): string { return getBadgeClass(this.status) }\n}\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;;AAUM,IAAO,kBAAP,MAAO,gBAAc;EAN3B,cAAA;AAOW,SAAA,SAAiB;;EAC1B,IAAI,aAAU;AAAa,WAAO,cAAc,KAAK,MAAM;EAAE;;;mCAFlD,iBAAc;AAAA;gFAAd,iBAAc,WAAA,CAAA,CAAA,WAAA,CAAA,GAAA,QAAA,EAAA,QAAA,SAAA,GAAA,OAAA,GAAA,MAAA,GAAA,QAAA,CAAA,CAAA,GAAA,OAAA,CAAA,GAAA,UAAA,SAAA,wBAAA,IAAA,KAAA;AAAA,MAAA,KAAA,GAAA;AAFd,IAAA,4BAAA,GAAA,QAAA,CAAA;AAAyC,IAAA,iBAAA,CAAA;AAAY,IAAA,0BAAA;;;AAAjC,IAAA,qBAAA,IAAA,UAAA;AAAqB,IAAA,oBAAA;AAAA,IAAA,4BAAA,IAAA,MAAA;;kBAD1C,YAAY,GAAA,eAAA,EAAA,CAAA;AAGlB,IAAO,iBAAP;;sEAAO,gBAAc,CAAA;UAN1B;WAAU;MACT,UAAU;MACV,YAAY;MACZ,SAAS,CAAC,YAAY;MACtB,UAAU;KACX;;UAEE;;;;6EADU,gBAAc,EAAA,WAAA,kBAAA,UAAA,gDAAA,YAAA,GAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

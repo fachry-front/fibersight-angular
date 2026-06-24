@@ -1,0 +1,85 @@
+{
+  "hash": "059ca951",
+  "configHash": "532d054f",
+  "lockfileHash": "dba2a19f",
+  "browserHash": "6e6b6b05",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "96d3b05b",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "02a84776",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "d22a71ab",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "5dbdde17",
+      "needsInterop": false
+    },
+    "@angular/platform-browser/animations": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/animations.mjs",
+      "file": "@angular_platform-browser_animations.js",
+      "fileHash": "a06c584c",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "b67345d9",
+      "needsInterop": false
+    },
+    "leaflet": {
+      "src": "../../../../../../node_modules/leaflet/dist/leaflet-src.js",
+      "file": "leaflet.js",
+      "fileHash": "73fe7e01",
+      "needsInterop": true
+    },
+    "socket.io-client": {
+      "src": "../../../../../../node_modules/socket.io-client/build/esm/index.js",
+      "file": "socket__io-client.js",
+      "fileHash": "3e5bc827",
+      "needsInterop": false
+    },
+    "vis-network/standalone/esm/vis-network.min.js": {
+      "src": "../../../../../../node_modules/vis-network/standalone/esm/vis-network.min.mjs",
+      "file": "vis-network_standalone_esm_vis-network__min__js.js",
+      "fileHash": "6ad5dcd5",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "8a2f1ff0",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-WYFG2KUY": {
+      "file": "chunk-WYFG2KUY.js"
+    },
+    "chunk-DGZ5BFBG": {
+      "file": "chunk-DGZ5BFBG.js"
+    },
+    "chunk-XV32C525": {
+      "file": "chunk-XV32C525.js"
+    },
+    "chunk-6T3D7FTU": {
+      "file": "chunk-6T3D7FTU.js"
+    },
+    "chunk-4MWRP73S": {
+      "file": "chunk-4MWRP73S.js"
+    }
+  }
+}
